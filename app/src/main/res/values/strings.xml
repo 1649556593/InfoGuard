@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InfoGuard</string>
+    <string name="shortcut_capture">拍照存档</string>
+    <string name="shortcut_capture_long">打开 InfoGuard 采集</string>
+</resources>
